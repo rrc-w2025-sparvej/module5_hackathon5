@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Forecast App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>git
+
+<body>
+  <header>
+    <h1>Weather Forecast App</h1>
+    <p>Check the current weather for any city</p>
+  </header>
+
+  <main>
+    <section class="search">
+      <h2>Search for Weather</h2>
+
+      <form id="weatherForm">
+        <input
+          type="text"
+          id="cityInput"
+          placeholder="Enter city name (e.g. Winnipeg)"
+          required
+        />
+        <button type="submit">Search</button>
+      </form>
+
+      <p id="status"></p>
+    </section>
+
+    <section id="weatherResult" class="hidden">
+      <h2 id="cityName"></h2>
+      <img id="icon" alt="Weather icon" />
+      <p id="temperature"></p>
+      <p id="description"></p>
+      <p id="humidity"></p>
+      <p id="wind"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      Data provided by the
+      <a href="https://openweathermap.org/" target="_blank">OpenWeatherMap API</a>.
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
