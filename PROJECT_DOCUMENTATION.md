@@ -2,24 +2,26 @@
 
 ## Project Overview
 
-[Provide a brief summary of the project, including the theme and objectives.]
+In this hackathon we will be utilizing our knowledge of API calls and usage,
+as well as asynchronous functions to display some weather information for a
+given city.
 
 ## Team Members:
 
--   Name 1
--   Name 2
--   Name 3
+-   Sania Parvej
+-   Parth Joshi
+-   Seth Boyer
 
 ## Member Contributions:
 
 ### Name 1:
 
--   Worked on [specific elements] of the webpage.
+-   Parth worked on CSS styling and JavaScript
 
 ### Name 2:
 
--   Was responsible for [specific tasks], focusing on [specific HTML elements].
+-   Sania worked on CSS and HTML
 
 ### Name 3:
 
--   Handled [specific sections], covering [specific topics or features].
+-   Seth completed documentation and JavaScript.
